@@ -22,6 +22,3 @@ Este projeto é um gerador de CPF em JavaScript, projetado para ajudar na criaç
 
 ## Contribuição
 Se você quiser contribuir com o projeto, sinta-se à vontade para abrir um pull request ou relatar problemas.
-
-## Licença
-Este projeto está sob a licença MIT.
