@@ -19,6 +19,3 @@ Este projeto é um gerador de CPF em JavaScript, projetado para ajudar na criaç
    ```
 2. Abra o arquivo `index.html` em um navegador.
 3. Utilize o botão para gerar um novo CPF.
-
-## Contribuição
-Se você quiser contribuir com o projeto, sinta-se à vontade para abrir um pull request ou relatar problemas.
